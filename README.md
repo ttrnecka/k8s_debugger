@@ -15,6 +15,8 @@ claude mcp add k8s-debugger -- uv run "$(pwd)/server.py"
 
 # K8s
 
+```
 kubectl apply -f k8s/
+```
 
-http://k8s-debugger-mcp.platform-tools.svc.cluster.local:8080
+Connect in cluster internally with http://k8s-debugger-mcp.platform-tools.svc.cluster.local:8080
